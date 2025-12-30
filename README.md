@@ -7,7 +7,6 @@ supports a custom config setup with the file .htconfig in the directory of the h
 e.g.
 
 ```
-rewrite /file /file.html
 redirect /oldfile.html /newfile.html
 deny /badpath
 ```
